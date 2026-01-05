@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabel Kebenaran Zakat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Kalkulator</a>
+  <a href="tabel.html">Tabel Kebenaran</a>
+  <a href="hukum.html">Hukum Logika</a>
+  <a href="dalil.html">Dalil</a>
+  <a href="algoritma.html">Algoritma</a>
+  <a href="panduan.html">Panduan</a>
+  <a href="about.html">About</a>
+</nav>
+
+<h2>Tabel Kebenaran Zakat Emas</h2>
+
+<div class="form-group">
+  <p><strong>Keterangan:</strong></p>
+  <ul>
+    <li><strong>P</strong> : Jumlah emas ≥ 85 gram (nisab)</li>
+    <li><strong>Q</strong> : Kepemilikan ≥ 1 tahun (haul)</li>
+    <li><strong>P ∧ Q</strong> : Wajib zakat</li>
+  </ul>
+</div>
+
+<div class="form-group">
+  <table border="1" width="100%" cellpadding="8" cellspacing="0" style="border-collapse: collapse; text-align:center;">
+    <thead style="background-color:#c8e6c9;">
+      <tr>
+        <th>P</th>
+        <th>Q</th>
+        <th>P ∧ Q</th>
+        <th>Kesimpulan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Benar</td>
+        <td>Benar</td>
+        <td>Benar</td>
+        <td>Wajib Zakat</td>
+      </tr>
+      <tr>
+        <td>Benar</td>
+        <td>Salah</td>
+        <td>Salah</td>
+        <td>Tidak Wajib Zakat</td>
+      </tr>
+      <tr>
+        <td>Salah</td>
+        <td>Benar</td>
+        <td>Salah</td>
+        <td>Tidak Wajib Zakat</td>
+      </tr>
+      <tr>
+        <td>Salah</td>
+        <td>Salah</td>
+        <td>Salah</td>
+        <td>Tidak Wajib Zakat</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="form-group">
+  <p>
+    Berdasarkan tabel kebenaran di atas, zakat emas <strong>hanya wajib</strong>
+    jika jumlah emas telah mencapai nisab <strong>dan</strong> dimiliki selama satu tahun penuh.
+  </p>
+</div>
+
+<footer>
+  UAS Matematika Logika © 2025
+</footer>
+
+</body>
+</html>

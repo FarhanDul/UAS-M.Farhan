@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Logic Challenge – Aplikasi Zakat</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+        <a href="index.html">Kalkulator</a>
+        <a href="tabel.html">Tabel Kebenaran</a>
+        <a href="hukum.html">Hukum Logika</a>
+        <a href="dalil.html">Dalil</a>
+        <a href="algoritma.html">Algoritma</a>
+        <a href="panduan.html">Panduan</a>
+        <a href="about.html">About</a>
+    </nav>
+  </body>
+<h2>Kalkulator Zakat Emas</h2>
+
+    <div class="form-group">
+        <input type="checkbox" id="aktifEmas" checked>
+        <label for="aktifEmas" style="display: inline;">Jumlah Emas (gram):</label>
+        <input type="number" id="jumlahEmas" value="0" min="0">
+    </div>
+
+    <div class="form-group">
+        <label for="lamaKepemilikan">Lama Kepemilikan (haul, tahun):</label>
+        <input type="number" id="lamaKepemilikan" value="0" min="0">
+    </div>
+
+    <button onclick="hitungZakat()">Periksa </button>
+
+    <hr>
+
+    <p id="hasilZakat"></p>
+    <p id="hukumLogika"></p>
+    <p id="argumenLogis"></p>
+    
+
+    <footer>UAS Matematika Logika © 2025</footer>
+
+    <script src="script.js""></script>
+  </body>
+</html>
